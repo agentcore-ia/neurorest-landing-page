@@ -45,7 +45,7 @@ def archivo_de(ruta: str) -> Path | None:
 
 
 paginas = sorted(
-    [p for p in RAIZ.glob("*.html")] + [p for p in RAIZ.glob("*/index.html") if p.parent.name not in ("herramientas", "scripts", "docs", "node_modules")]
+    [p for p in RAIZ.glob("*.html") if not re.fullmatch(r"google[0-9a-f]+\.html", p.name)] + [p for p in RAIZ.glob("*/index.html") if p.parent.name not in ("herramientas", "scripts", "docs", "node_modules")]
 )
 titulos: dict[str, str] = {}
 descripciones: dict[str, str] = {}
