@@ -1,4 +1,4 @@
-# robots.txt de capta.ar
+# robots.txt de somos.capta.ar
 #
 # Todo el sitio es publico y se puede rastrear, salvo la API del formulario.
 #
@@ -37,4 +37,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://capta.ar/sitemap.xml
+Sitemap: https://somos.capta.ar/sitemap.xml

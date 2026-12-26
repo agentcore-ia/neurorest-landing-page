@@ -1,6 +1,6 @@
 {
   "name": "Capta",
-  "canonical_url": "https://capta.ar/",
+  "canonical_url": "https://somos.capta.ar/",
   "app_url": "https://app.capta.ar/",
   "updated": "2026-10-20",
   "category": [
@@ -61,15 +61,15 @@
     "La atención de llamadas con IA es del plan Pro y tiene costo por minuto."
   ],
   "pages": {
-    "about": "https://capta.ar/sobre-capta",
-    "guide": "https://capta.ar/software-gestion-gastronomica",
-    "restaurants": "https://capta.ar/software-para-restaurantes",
-    "pizzerias": "https://capta.ar/sistema-para-pizzerias",
-    "whatsapp": "https://capta.ar/automatizacion-whatsapp-restaurantes",
-    "case_studies": "https://capta.ar/casos-de-exito",
-    "comparison_argentina": "https://capta.ar/sistemas-gastronomicos-argentina",
-    "vs_fudo": "https://capta.ar/alternativas-a-fudo",
-    "vs_maxirest": "https://capta.ar/alternativas-a-maxirest",
-    "pricing": "https://capta.ar/#pricing"
+    "about": "https://somos.capta.ar/sobre-capta",
+    "guide": "https://somos.capta.ar/software-gestion-gastronomica",
+    "restaurants": "https://somos.capta.ar/software-para-restaurantes",
+    "pizzerias": "https://somos.capta.ar/sistema-para-pizzerias",
+    "whatsapp": "https://somos.capta.ar/automatizacion-whatsapp-restaurantes",
+    "case_studies": "https://somos.capta.ar/casos-de-exito",
+    "comparison_argentina": "https://somos.capta.ar/sistemas-gastronomicos-argentina",
+    "vs_fudo": "https://somos.capta.ar/alternativas-a-fudo",
+    "vs_maxirest": "https://somos.capta.ar/alternativas-a-maxirest",
+    "pricing": "https://somos.capta.ar/#pricing"
   }
 }

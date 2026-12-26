@@ -1,4 +1,4 @@
-"""Revisa el SEO tecnico de capta.ar sin publicar nada.
+"""Revisa el SEO tecnico de somos.capta.ar sin publicar nada.
 
     cd herramientas && npm run verificar
 
@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 RAIZ = Path(__file__).resolve().parent.parent
-SITIO = "https://capta.ar"
+SITIO = "https://somos.capta.ar"
 DOMINIO_VIEJO = "neurorest.com.ar"
 # La analitica y los textos legales de la politica de privacidad nombran el
 # dominio viejo a proposito: los cambia Capta cuando lo decida.
@@ -133,7 +133,7 @@ for u in urls:
 # robots
 robots = (RAIZ / "robots.txt").read_text(encoding="utf-8")
 if f"Sitemap: {SITIO}/sitemap.xml" not in robots:
-    errores.append("robots.txt: no apunta al sitemap de capta.ar")
+    errores.append("robots.txt: no apunta al sitemap de somos.capta.ar")
 
 for archivo in ("capta-ai-context.json", "vercel.json"):
     try:

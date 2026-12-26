@@ -1,5 +1,7 @@
 # SEO y GEO de capta.ar — informe y plan
 
+> Desde el 26/12/2026 la landing vive en **somos.capta.ar**; en capta.ar esta la app de Capta Delivery. Donde este informe dice capta.ar, leer somos.capta.ar.
+
 Actualizado: 20 de octubre de 2026.
 
 Objetivo: que capta.ar se entienda (para Google y para ChatGPT, Perplexity,

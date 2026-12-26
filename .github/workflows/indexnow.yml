@@ -1,8 +1,8 @@
 # Avisa a Bing (y a los demas buscadores de IndexNow) cada vez que se publica
-# capta.ar, para que indexen las paginas nuevas o cambiadas sin esperar al
+# somos.capta.ar, para que indexen las paginas nuevas o cambiadas sin esperar al
 # rastreo. ChatGPT y Copilot buscan en el indice de Bing.
 #
-# La clave es publica a proposito: Bing la lee en https://capta.ar/<clave>.txt
+# La clave es publica a proposito: Bing la lee en https://somos.capta.ar/<clave>.txt
 # para comprobar que el aviso viene del dueño del sitio.
 name: IndexNow
 
@@ -17,26 +17,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Ver cómo responde capta.ar
+      - name: Ver cómo responde somos.capta.ar
         run: |
-          curl -sS -m 20 -o /dev/null -w "capta.ar -> %{http_code} %{redirect_url}\n" https://capta.ar/ || true
-          curl -sS -m 20 -o /dev/null -w "www.capta.ar -> %{http_code} %{redirect_url}\n" https://www.capta.ar/ || true
+          curl -sS -m 20 -o /dev/null -w "somos.capta.ar -> %{http_code} %{redirect_url}\n" https://somos.capta.ar/ || true
       - name: Esperar a que Vercel publique
         run: |
           for i in $(seq 1 20); do
-            if curl -fsSL -m 20 https://capta.ar/92e744073a6a5fb3a74c00ef3acc4da2.txt | grep -q 92e744073a6a5fb3a74c00ef3acc4da2; then exit 0; fi
+            if curl -fsSL -m 20 https://somos.capta.ar/92e744073a6a5fb3a74c00ef3acc4da2.txt | grep -q 92e744073a6a5fb3a74c00ef3acc4da2; then exit 0; fi
             sleep 15
           done
-          echo "::error::La clave de IndexNow no está publicada en capta.ar" && exit 1
+          echo "::error::La clave de IndexNow no está publicada en somos.capta.ar" && exit 1
       - name: Enviar las URLs del sitemap
         run: |
           python3 - <<'PY'
           import json, re, urllib.request
           urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
           cuerpo = json.dumps({
-              "host": "capta.ar",
+              "host": "somos.capta.ar",
               "key": "92e744073a6a5fb3a74c00ef3acc4da2",
-              "keyLocation": "https://capta.ar/92e744073a6a5fb3a74c00ef3acc4da2.txt",
+              "keyLocation": "https://somos.capta.ar/92e744073a6a5fb3a74c00ef3acc4da2.txt",
               "urlList": urls,
           }).encode()
           pedido = urllib.request.Request("https://api.indexnow.org/indexnow", data=cuerpo,

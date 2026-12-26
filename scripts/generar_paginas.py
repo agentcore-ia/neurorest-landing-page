@@ -1,4 +1,4 @@
-"""Arma las paginas de soluciones de capta.ar, el JSON-LD de la home y el sitemap.
+"""Arma las paginas de soluciones de somos.capta.ar, el JSON-LD de la home y el sitemap.
 
 Las paginas son HTML estatico: se generan una vez, se commitean y Vercel las
 sirve tal cual. Asi cualquier rastreador (con o sin JavaScript) lee el
@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from contenido import ACTUALIZADO, ACTUALIZADO_TEXTO, PAGINAS, TESTIMONIOS, CLIENTES  # noqa: E402
 
-SITIO = "https://capta.ar"
+SITIO = "https://somos.capta.ar"
 VERSION = "20261020"
 
 ORGANIZACION = {
@@ -33,7 +33,7 @@ ORGANIZACION = {
     "logo": {"@type": "ImageObject", "url": f"{SITIO}/logo-capta.png", "width": 560, "height": 584},
     "alternateName": "Capta, sistema gastronómico",
     "description": "Capta es un software de gestión gastronómica con inteligencia artificial, hecho en Argentina, para restaurantes, bares, pizzerías y locales de comida.",
-    "disambiguatingDescription": "Capta (capta.ar) es el sistema de gestión gastronómica con IA hecho en Argentina, distinto de otros productos de software que también se llaman Capta.",
+    "disambiguatingDescription": "Capta (somos.capta.ar) es el sistema de gestión gastronómica con IA hecho en Argentina, distinto de otros productos de software que también se llaman Capta.",
     "knowsAbout": ["software de gestión gastronómica", "sistemas para restaurantes", "inteligencia artificial para restaurantes", "automatización de WhatsApp para restaurantes", "delivery para restaurantes"],
     "areaServed": {"@type": "Country", "name": "Argentina"},
     "knowsLanguage": "es-AR",

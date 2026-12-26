@@ -1,4 +1,4 @@
-# Contenido de las paginas de soluciones y comparativas de capta.ar.
+# Contenido de las paginas de soluciones y comparativas de somos.capta.ar.
 #
 # REGLAS para editar esto (son las que hacen que una pagina sirva):
 #
@@ -19,7 +19,7 @@ ACTUALIZADO = "2026-10-20"
 ACTUALIZADO_TEXTO = "20 de octubre de 2026"
 
 PRECIOS_TEXTO = (
-    "Los planes publicados en capta.ar son Base ($50.000 por mes), Growth ($65.000 por mes) "
+    "Los planes publicados en somos.capta.ar son Base ($50.000 por mes), Growth ($65.000 por mes) "
     "y Pro ($85.000 por mes, más $150 por minuto de llamada atendida por la IA)."
 )
 
@@ -505,7 +505,7 @@ PAGINAS = [
             "<strong>Qué es:</strong> un software de gestión gastronómica en la nube que suma atención automática con IA.",
             "<strong>Para quién:</strong> restaurantes, pizzerías, hamburgueserías, rotiserías, heladerías, cafeterías y bares, con salón, take away o delivery.",
             "<strong>Dónde:</strong> hecho en Argentina, para negocios gastronómicos de Argentina.",
-            "<strong>Sitio oficial:</strong> <a class=\"pg-link\" href=\"https://capta.ar/\">capta.ar</a>. Panel de clientes: <a class=\"pg-link\" href=\"https://app.capta.ar/\">app.capta.ar</a>.",
+            "<strong>Sitio oficial:</strong> <a class=\"pg-link\" href=\"https://somos.capta.ar/\">somos.capta.ar</a>. Panel de clientes: <a class=\"pg-link\" href=\"https://app.capta.ar/\">app.capta.ar</a>.",
         ],
         "bloques": [
             {"tipo": "tarjetas", "h2": "Productos", "items": [

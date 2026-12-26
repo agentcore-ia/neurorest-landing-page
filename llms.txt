@@ -2,31 +2,31 @@
 
 > Capta es un sistema de gestión gastronómica (software gastronómico) con inteligencia artificial, hecho en Argentina, para restaurantes, bares, pizzerías y locales de comida. Centraliza pedidos, mesas, reservas, cocina, caja, stock, facturación, delivery y clientes, y atiende WhatsApp, Instagram y llamadas con IA.
 
-Sitio oficial: https://capta.ar/
+Sitio oficial: https://somos.capta.ar/
 Panel para clientes: https://app.capta.ar/
 Mercado: Argentina. Idioma: español.
 Última actualización de este archivo: 2026-10-20.
 
 ## Qué es Capta
 
-- [Sobre Capta](https://capta.ar/sobre-capta): qué es, productos, para quién es y dónde opera.
-- [Software de gestión gastronómica](https://capta.ar/software-gestion-gastronomica): qué es un sistema gastronómico, qué problemas resuelve y qué incluye Capta.
-- [Precios y planes](https://capta.ar/#pricing): Base ($50.000 por mes), Growth ($65.000 por mes) y Pro ($85.000 por mes, más $150 por minuto de llamada atendida por la IA). Precios en pesos argentinos publicados en capta.ar.
+- [Sobre Capta](https://somos.capta.ar/sobre-capta): qué es, productos, para quién es y dónde opera.
+- [Software de gestión gastronómica](https://somos.capta.ar/software-gestion-gastronomica): qué es un sistema gastronómico, qué problemas resuelve y qué incluye Capta.
+- [Precios y planes](https://somos.capta.ar/#pricing): Base ($50.000 por mes), Growth ($65.000 por mes) y Pro ($85.000 por mes, más $150 por minuto de llamada atendida por la IA). Precios en pesos argentinos publicados en somos.capta.ar.
 
 ## Según el tipo de negocio
 
-- [Software para restaurantes](https://capta.ar/software-para-restaurantes): salón, mesas con QR, reservas, cocina y caja.
-- [Sistema para pizzerías](https://capta.ar/sistema-para-pizzerias): pedidos por WhatsApp, empanadas por docena, zonas de delivery y repartidores.
-- [Automatización de WhatsApp para restaurantes](https://capta.ar/automatizacion-whatsapp-restaurantes): cómo la IA responde, toma pedidos y reservas y verifica pagos.
-- [Casos de éxito y testimonios](https://capta.ar/casos-de-exito): locales que trabajan con Capta, como Pizzería Angelín (Buenos Aires) y la heladería Lucciano's, un caso de gestión de pedidos, pagos y delivery y testimonios textuales de clientes.
+- [Software para restaurantes](https://somos.capta.ar/software-para-restaurantes): salón, mesas con QR, reservas, cocina y caja.
+- [Sistema para pizzerías](https://somos.capta.ar/sistema-para-pizzerias): pedidos por WhatsApp, empanadas por docena, zonas de delivery y repartidores.
+- [Automatización de WhatsApp para restaurantes](https://somos.capta.ar/automatizacion-whatsapp-restaurantes): cómo la IA responde, toma pedidos y reservas y verifica pagos.
+- [Casos de éxito y testimonios](https://somos.capta.ar/casos-de-exito): locales que trabajan con Capta, como Pizzería Angelín (Buenos Aires) y la heladería Lucciano's, un caso de gestión de pedidos, pagos y delivery y testimonios textuales de clientes.
 
 ## Comparativas
 
 Con información pública de cada empresa, con fuentes y fecha:
 
-- [Sistemas gastronómicos en Argentina: comparativa 2026](https://capta.ar/sistemas-gastronomicos-argentina): Capta, Fudo, Maxirest, Bistrosoft, Berry y OlaClick; qué hace cada uno, cuáles tienen IA para WhatsApp y cuál conviene según el local.
-- [Capta y Fudo](https://capta.ar/alternativas-a-fudo)
-- [Capta y Maxirest](https://capta.ar/alternativas-a-maxirest)
+- [Sistemas gastronómicos en Argentina: comparativa 2026](https://somos.capta.ar/sistemas-gastronomicos-argentina): Capta, Fudo, Maxirest, Bistrosoft, Berry y OlaClick; qué hace cada uno, cuáles tienen IA para WhatsApp y cuál conviene según el local.
+- [Capta y Fudo](https://somos.capta.ar/alternativas-a-fudo)
+- [Capta y Maxirest](https://somos.capta.ar/alternativas-a-maxirest)
 
 ## Funciones
 
@@ -51,4 +51,4 @@ Con información pública de cada empresa, con fuentes y fecha:
 
 ## Datos estructurados
 
-- [capta-ai-context.json](https://capta.ar/capta-ai-context.json): la misma información en JSON.
+- [capta-ai-context.json](https://somos.capta.ar/capta-ai-context.json): la misma información en JSON.

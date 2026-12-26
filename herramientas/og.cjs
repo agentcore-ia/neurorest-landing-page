@@ -1,4 +1,4 @@
-// Genera ../og-capta.png (1200x630), la imagen que se ve al compartir capta.ar.
+// Genera ../og-capta.png (1200x630), la imagen que se ve al compartir somos.capta.ar.
 //   npm run og
 const path = require('path');
 const sharp = require('sharp');
