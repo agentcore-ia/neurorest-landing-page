@@ -368,7 +368,6 @@ svg rect[fill="#f5f5f7"] { fill:#f4f0e7; }
 #circuito .cv-dato strong { font-family:'Manrope',sans-serif; font-size:clamp(34px,4.4vw,58px); font-weight:700; letter-spacing:-.05em; line-height:1; }
 #circuito .cv-dato p { color:#24160c; font-size:17px; font-weight:500; line-height:1.55; }
 #circuito .cv-dato small { display:block; margin-top:8px; font-size:13px; line-height:1.5; }
-#circuito .cv-nota { margin-top:22px; color:#b5b1a4; font-size:13px; line-height:1.6; }
 @media(max-width:900px) {
   #circuito .cv-top,#circuito .cv-demo,#circuito .cv-cards,#circuito .cv-dato { grid-template-columns:minmax(0,1fr); }
   #circuito .cv-top { gap:24px; } #circuito .cv-demo { gap:40px; margin-top:48px; }
