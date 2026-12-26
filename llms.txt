@@ -40,6 +40,7 @@ Con información pública de cada empresa, con fuentes y fecha:
 - Delivery: precios por zona dibujados en el mapa, asignación de repartidores, liquidaciones y seguimiento en vivo para el cliente.
 - Capta Delivery, en las ciudades donde opera: red de repartidores y app de pedidos con los locales adheridos.
 - CRM, programa de puntos y campañas automáticas para recuperar clientes que dejaron de pedir.
+- Circuito de ventas (acceso anticipado, para locales con delivery propio): ofertas por WhatsApp según el clima, los partidos y las costumbres de cada cliente.
 - Analíticas y Gerente IA, un asistente para consultar cómo viene el negocio.
 
 ## Limitaciones conocidas

@@ -330,3 +330,48 @@ svg rect[fill="#f5f5f7"] { fill:#f4f0e7; }
 .reference-copy h1 .hero-kicker { display:block; margin:0 0 18px; color:#ff6a0a; font-size:12.5px; line-height:1.4; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
 .reference-copy h1 .hero-kicker::before { content:''; display:inline-block; width:18px; height:2px; background:currentColor; margin:0 10px 3px 0; vertical-align:middle; }
 @media (max-width: 767px) { .reference-copy h1 .hero-kicker { font-size:9.5px; letter-spacing:.09em; margin-bottom:14px; } .reference-copy h1 .hero-kicker::before { width:12px; margin-right:7px; } }
+
+/* Circuito de ventas */
+#circuito { background:#292a23; border-radius:32px; margin:24px; }
+#circuito .cv-top { display:grid; grid-template-columns:1.15fr .85fr; gap:60px; align-items:end; }
+#circuito .cv-eyebrow { color:#ff9345; }
+#circuito .t-ember { color:#ff8a3d; }
+#circuito .cv-lead { color:#d9d5c8; font-size:18px; line-height:1.65; }
+#circuito .cv-cta { display:inline-flex; align-items:center; gap:10px; margin-top:26px; padding:16px 26px; border-radius:12px; font-size:16px; font-weight:700; background:#ff8a3d; color:#24160c; }
+#circuito .cv-cta:hover { background:#ffa262; }
+#circuito .cv-cta .material-symbols-outlined { font-size:20px; }
+#circuito .cv-demo { display:grid; grid-template-columns:1.1fr .9fr; gap:60px; align-items:center; margin-top:70px; }
+#circuito .cv-steps { display:grid; gap:30px; }
+#circuito .cv-steps li { display:flex; gap:18px; }
+#circuito .cv-n { flex:none; display:grid; place-items:center; width:36px; height:36px; border-radius:50%; background:#ff8a3d; color:#24160c; font-size:15px; font-weight:700; }
+#circuito h3 { font-size:20px; font-weight:600; letter-spacing:-.03em; line-height:1.3; }
+#circuito .cv-steps p,#circuito .cv-cards p { margin-top:6px; color:#c9c5b8; font-size:16px; line-height:1.6; }
+#circuito .cv-steps h3 { padding-top:5px; }
+#circuito .cv-chat { overflow:hidden; border-radius:26px; background:#f6f1e7; color:#28271f; }
+#circuito .cv-chat-head { display:flex; align-items:center; gap:12px; padding:18px 22px; background:#fff; }
+#circuito .cv-chat-head > span { flex:none; display:grid; place-items:center; width:40px; height:40px; border-radius:50%; background:var(--accent); color:#fff; font-weight:800; }
+#circuito .cv-chat-head b { display:block; font-size:15px; }
+#circuito .cv-chat-head small { font-size:12px; color:#6b685e; }
+#circuito .cv-chat-body { display:flex; flex-direction:column; gap:10px; padding:20px; }
+#circuito .cv-hora { align-self:center; margin:4px 0; font-size:12px; color:#6b685e; }
+#circuito .cv-msg { max-width:86%; padding:12px 15px; border-radius:16px; font-size:15px; line-height:1.5; }
+#circuito .cv-local { align-self:flex-start; background:#fff; border-top-left-radius:4px; }
+#circuito .cv-cliente { align-self:flex-end; background:#ffe0c8; border-top-right-radius:4px; }
+#circuito .cv-link { display:block; margin-top:10px; padding:10px; border-radius:10px; background:#fff0e4; color:#a33d08; font-weight:700; text-align:center; }
+#circuito .cv-ok { align-self:center; display:flex; align-items:center; gap:7px; margin:4px 0; padding:9px 16px; border-radius:20px; background:#292a23; color:#fff; font-size:13px; font-weight:600; }
+#circuito .cv-ok .material-symbols-outlined { font-size:18px; color:#7ed957; }
+#circuito .cv-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:70px; }
+#circuito .cv-cards > div { padding:28px; border-radius:20px; background:#35362e; }
+#circuito .cv-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+#circuito .cv-chips span { padding:6px 12px; border-radius:20px; background:#4a4638; color:#ffd9bc; font-size:13px; font-weight:600; }
+#circuito .cv-dato { display:grid; grid-template-columns:auto 1fr; gap:44px; align-items:center; margin-top:18px; padding:34px 28px; border-radius:20px; background:#ff8a3d; color:#24160c; }
+#circuito .cv-dato strong { font-family:'Manrope',sans-serif; font-size:clamp(34px,4.4vw,58px); font-weight:700; letter-spacing:-.05em; line-height:1; }
+#circuito .cv-dato p { color:#24160c; font-size:17px; font-weight:500; line-height:1.55; }
+#circuito .cv-dato small { display:block; margin-top:8px; font-size:13px; line-height:1.5; }
+#circuito .cv-nota { margin-top:22px; color:#b5b1a4; font-size:13px; line-height:1.6; }
+@media(max-width:900px) {
+  #circuito .cv-top,#circuito .cv-demo,#circuito .cv-cards,#circuito .cv-dato { grid-template-columns:minmax(0,1fr); }
+  #circuito .cv-top { gap:24px; } #circuito .cv-demo { gap:40px; margin-top:48px; }
+  #circuito .cv-cards { margin-top:40px; } #circuito .cv-dato { gap:16px; }
+}
+@media(max-width:767px) { #circuito { margin:12px; border-radius:20px; } #circuito .cv-lead { font-size:16px; } #circuito .cv-chat-body { padding:16px 14px; } }

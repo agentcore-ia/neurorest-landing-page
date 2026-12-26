@@ -163,6 +163,14 @@
         },
         {
           "@type": "Question",
+          "name": "¿Qué es el circuito de ventas de Capta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una función en acceso anticipado que usa el clima, los partidos y las costumbres de cada cliente para ofrecerle algo por WhatsApp a quien suele pedir a esa hora. El beneficio ya va aplicado en el link, el local decide cuál es y si aprueba cada envío, y después de la entrega Capta pregunta cómo estuvo. Es para locales con delivery propio."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Capta sirve para pizzerías, bares y cafeterías?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -518,7 +526,7 @@
     .reveal { opacity: 1; transform: none; }
   }
 </style>
-<link rel="stylesheet" href="/capta-refresh.css?v=20261020"/>
+<link rel="stylesheet" href="/capta-refresh.css?v=20261226"/>
 <script defer src="/capta-refresh.js"></script>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Contexto de Capta para asistentes de IA"/>
 <link rel="alternate" type="application/json" href="/capta-ai-context.json" title="Datos estructurados de Capta para asistentes de IA"/>
@@ -538,7 +546,7 @@
       <a href="#comparison">Beneficios</a>
       <a href="#pricing">Precios</a>
       <a class="mobile-login" href="https://app.capta.ar/">Iniciar sesión</a>
-      <details class="nav-resources"><summary>Recursos <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.7"/></svg></summary><div class="resources-menu"><a href="/software-gestion-gastronomica">Software de gestión gastronómica</a><a href="/software-para-restaurantes">Software para restaurantes</a><a href="/sistema-para-pizzerias">Sistema para pizzerías</a><a href="/automatizacion-whatsapp-restaurantes">Automatización de WhatsApp</a><a href="/alternativas-a-fudo">Alternativas a Fudo</a><a href="/alternativas-a-maxirest">Alternativas a Maxirest</a><a href="#menu">Menús de ejemplo</a><a href="#faq">Preguntas frecuentes</a><a href="/sobre-capta">Sobre Capta</a></div></details>
+      <details class="nav-resources"><summary>Recursos <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.7"/></svg></summary><div class="resources-menu"><a href="#circuito">Circuito de ventas <b style="color:#c8460c">Nuevo</b></a><a href="/software-gestion-gastronomica">Software de gestión gastronómica</a><a href="/software-para-restaurantes">Software para restaurantes</a><a href="/sistema-para-pizzerias">Sistema para pizzerías</a><a href="/automatizacion-whatsapp-restaurantes">Automatización de WhatsApp</a><a href="/alternativas-a-fudo">Alternativas a Fudo</a><a href="/alternativas-a-maxirest">Alternativas a Maxirest</a><a href="#menu">Menús de ejemplo</a><a href="#faq">Preguntas frecuentes</a><a href="/sobre-capta">Sobre Capta</a></div></details>
     </div>
     <div class="reference-nav-actions"><a class="login-link" href="https://app.capta.ar/">Iniciar sesión</a><button onclick="openModal()" class="reference-start">Comenzar ahora</button></div>
   </div>
@@ -729,6 +737,57 @@
         </g>
       </svg>
     </div>
+  </div>
+</section>
+
+<!-- ════════════════ NUEVO · CIRCUITO DE VENTAS ════════════════ -->
+<section id="circuito" class="scroll-mt-14 px-5 py-28 text-white md:px-8 md:py-40" aria-labelledby="circuito-heading">
+  <div class="mx-auto max-w-6xl">
+    <div class="cv-top reveal">
+      <div>
+        <p class="t-eyebrow cv-eyebrow">Nuevo · Circuito de ventas</p>
+        <h2 id="circuito-heading" class="t-display mt-5">Vendé antes de que <span class="t-ember">se acuerden de pedir.</span></h2>
+      </div>
+      <div>
+        <p class="cv-lead">Capta cruza el clima, los partidos y las costumbres de cada cliente. Le escribe por WhatsApp a quien suele pedir a esa hora, con un beneficio listo para usar. Y el pedido entra solo a tu cocina.</p>
+        <button type="button" onclick="openModal('circuito')" class="btn-ember cv-cta">Pedir acceso anticipado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+      </div>
+    </div>
+
+    <div class="cv-demo">
+      <ol class="cv-steps">
+        <li class="reveal"><span class="cv-n">1</span><div><h3>Ve venir la oportunidad</h3><p>Viernes, 33 grados y a la noche juega Boca.</p></div></li>
+        <li class="reveal"><span class="cv-n">2</span><div><h3>Elige a quién escribirle</h3><p>Martín pidió 9 veces un viernes a esta hora. Lo que más pide: la napolitana.</p></div></li>
+        <li class="reveal"><span class="cv-n">3</span><div><h3>Le manda la oferta justa</h3><p>Con su nombre, su plato favorito y un link con el beneficio ya aplicado.</p></div></li>
+        <li class="reveal"><span class="cv-n">4</span><div><h3>El pedido entra solo</h3><p>Martín elige, paga online y la comanda sale en la cocina.</p></div></li>
+        <li class="reveal"><span class="cv-n">5</span><div><h3>Pregunta cómo estuvo</h3><p>Si le encantó, lo invita a dejar una reseña en Google. Si algo falló, le pide disculpas, le manda un cupón y te avisa.</p></div></li>
+      </ol>
+
+      <div class="cv-chat reveal" role="img" aria-label="Ejemplo de conversación: Capta le ofrece envío gratis a un cliente antes del partido, el cliente pide desde el link y después cuenta que le encantó">
+        <div class="cv-chat-head"><span>P</span><div><b>Pizzería Don Justo</b><small>WhatsApp · ejemplo</small></div></div>
+        <div class="cv-chat-body">
+          <p class="cv-hora">Viernes 18:02</p>
+          <div class="cv-msg cv-local">Hola Martín 👋 Hoy se juega Boca - Racing. ¿Dejás pedida tu napolitana? Tenés <b>envío gratis</b> hasta las 23.<span class="cv-link">Pedir con envío gratis</span></div>
+          <div class="cv-ok"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span> Pedido pagado · en cocina</div>
+          <p class="cv-hora">Viernes 22:10</p>
+          <div class="cv-msg cv-local">¿Cómo estuvo todo, Martín?</div>
+          <div class="cv-msg cv-cliente">Tremenda la napo 🙌</div>
+          <div class="cv-msg cv-local">¡Qué bueno! ¿Nos dejás una reseña? Nos ayuda un montón 🧡</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cv-cards">
+      <div class="reveal"><h3>Vos ponés el beneficio</h3><p>Uno distinto para cada ocasión, con compra mínima si querés.</p><div class="cv-chips"><span>Envío gratis</span><span>2x1</span><span>% de descuento</span><span>$ de descuento</span><span>Producto de regalo</span></div></div>
+      <div class="reveal"><h3>Con tu OK o en automático</h3><p>Aprobás cada oferta desde el celular viendo a quién le llega y por qué. O dejás que salga sola.</p></div>
+      <div class="reveal"><h3>Sabés cuánto te dejó</h3><p>Ofertas enviadas, pedidos, ventas, descuentos y opiniones de los últimos 30 días. Sin adivinar.</p></div>
+    </div>
+
+    <div class="cv-dato reveal">
+      <strong>20 veces más</strong>
+      <div><p>Es lo que volvieron a pedir en su horario habitual los clientes con una costumbre marcada, comparados con el resto. Por eso Capta no le escribe a todos: le escribe al que está por pedir.</p><small>Medido sobre los pedidos de un restaurante que usa Capta, julio a diciembre de 2026. Describe la costumbre de los clientes, no el resultado de las ofertas.</small></div>
+    </div>
+    <p class="cv-nota">En acceso anticipado, para locales con delivery propio. La atención con IA y el pago online requieren tener activados el agente de Capta y Mercado Pago.</p>
   </div>
 </section>
 
@@ -1674,6 +1733,13 @@
       </div>
       <div class="qa">
         <button class="qa-toggle flex w-full items-center justify-between gap-6 px-7 py-5 text-left" aria-expanded="false">
+          <span class="text-[16px] font-bold text-[#1d1d1f] md:text-lg">¿Qué es el circuito de ventas de Capta?</span>
+          <span class="qa-x material-symbols-outlined shrink-0 text-[#ff6b1a]">add</span>
+        </button>
+        <div class="qa-body"><div><p class="px-7 pb-6 text-[14.5px] font-medium leading-relaxed text-[#6e6e73]">Es una función en acceso anticipado que usa el clima, los partidos y las costumbres de cada cliente para ofrecerle algo por WhatsApp a quien suele pedir a esa hora. El beneficio ya va aplicado en el link, el local decide cuál es y si aprueba cada envío, y después de la entrega Capta pregunta cómo estuvo. Es para locales con delivery propio.</p></div></div>
+      </div>
+      <div class="qa">
+        <button class="qa-toggle flex w-full items-center justify-between gap-6 px-7 py-5 text-left" aria-expanded="false">
           <span class="text-[16px] font-bold text-[#1d1d1f] md:text-lg">¿Capta sirve para pizzerías, bares y cafeterías?</span>
           <span class="qa-x material-symbols-outlined shrink-0 text-[#ff6b1a]">add</span>
         </button>
@@ -1805,6 +1871,7 @@
         <li><a href="#operations" class="transition-colors hover:text-[#1d1d1f]">Operación</a></li>
         <li><a href="#menu" class="transition-colors hover:text-[#1d1d1f]">Menús</a></li>
         <li><a href="#marketing" class="transition-colors hover:text-[#1d1d1f]">Marketing</a></li>
+        <li><a href="#circuito" class="transition-colors hover:text-[#1d1d1f]">Circuito de ventas</a></li>
         <li><a href="#funciones" class="transition-colors hover:text-[#1d1d1f]">Funciones</a></li>
         <li><a href="#pricing" class="transition-colors hover:text-[#1d1d1f]">Precios</a></li>
         <li><a href="/automatizacion-gastronomica.html" class="transition-colors hover:text-[#1d1d1f]">Automatizaci&oacute;n gastron&oacute;mica</a></li>
@@ -1846,6 +1913,7 @@
       <p class="mt-2 text-[15px] font-medium text-[#6e6e73]" id="modalDesc">Dejanos tus datos y nuestro equipo te contactará en breve.</p>
 
       <form name="contact" onsubmit="submitDemo(event)" class="mt-7 space-y-4 text-left">
+        <input type="hidden" name="interes" id="interes" value="">
         <div>
           <label class="mb-1.5 block text-[13px] font-bold text-[#1d1d1f]" for="name">Nombre completo</label>
           <input type="text" name="name" id="name" required class="w-full rounded-xl border-0 bg-[#f5f5f7] px-4 py-3.5 text-[15px] placeholder:text-[#a1a1a6] focus:ring-2 focus:ring-[#ff6b1a]" placeholder="Ej. Juan Pérez">
@@ -1880,6 +1948,7 @@
   let modalTrigger;
   function openModal(type = 'demo') {
     modalTrigger = document.activeElement;
+    document.getElementById('interes').value = type === 'circuito' ? 'Circuito de ventas' : '';
     const modal = document.getElementById('demoModal');
     const content = document.getElementById('modalContent');
     const title = document.getElementById('modalTitle');
@@ -1892,6 +1961,9 @@
     if (type === 'analytic') {
       title.innerText = 'Descubrir analítica';
       desc.innerText = 'Solicitá un caso de estudio sobre nuestro Gerente IA conectando tu punto de venta.';
+    } else if (type === 'circuito') {
+      title.innerText = 'Acceso anticipado';
+      desc.innerText = 'Dejanos tus datos y te mostramos cómo funcionaría el circuito de ventas en tu local.';
     } else {
       title.innerText = 'Solicitar demo';
       desc.innerText = 'Dejanos tus datos y nuestro equipo te contactará en breve.';

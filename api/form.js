@@ -28,20 +28,23 @@ function buildEmailPayload(body) {
   const name = escapeHtml(body.name || '');
   const restaurant = escapeHtml(body.restaurant || '');
   const phone = escapeHtml(body.phone || '');
+  const interes = String(body.interes || '').replace(/[\r\n]+/g, ' ').slice(0, 60);
 
   return {
-    subject: 'Nueva solicitud desde la landing de capta',
+    subject: `Nueva solicitud desde la landing de capta${interes ? ` - ${interes}` : ''}`,
     html: `
       <h2>Nueva solicitud de contacto</h2>
       <p><strong>Nombre:</strong> ${name}</p>
       <p><strong>Restaurante:</strong> ${restaurant}</p>
       <p><strong>Teléfono:</strong> ${phone}</p>
+      ${interes ? `<p><strong>Le interesa:</strong> ${escapeHtml(interes)}</p>` : ''}
     `,
     text:
       `Nueva solicitud de contacto\n\n` +
       `Nombre: ${body.name || ''}\n` +
       `Restaurante: ${body.restaurant || ''}\n` +
-      `Teléfono: ${body.phone || ''}`,
+      `Teléfono: ${body.phone || ''}` +
+      (interes ? `\nLe interesa: ${interes}` : ''),
   };
 }
 
