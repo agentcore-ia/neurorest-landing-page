@@ -370,6 +370,7 @@ def pagina(p: dict) -> str:
 </main>
 {footer()}
 <script src="/assets/paginas.js?v={VERSION}" defer></script>
+<script defer src="/medidor.js"></script>
 </body>
 </html>
 '''
@@ -518,6 +519,7 @@ def pagina_404() -> str:
 </main>
 {footer()}
 <script src="/assets/paginas.js?v={VERSION}" defer></script>
+<script defer src="/medidor.js"></script>
 </body>
 </html>
 '''

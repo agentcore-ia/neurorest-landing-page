@@ -528,6 +528,7 @@
 </style>
 <link rel="stylesheet" href="/capta-refresh.css?v=20261226b"/>
 <script defer src="/capta-refresh.js"></script>
+<script defer src="/medidor.js"></script>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Contexto de Capta para asistentes de IA"/>
 <link rel="alternate" type="application/json" href="/capta-ai-context.json" title="Datos estructurados de Capta para asistentes de IA"/>
 <!-- Tailwind compilado (herramientas/): mismo resultado que el CDN, sin generarlo en el navegador. Va al final del head, donde el CDN inyectaba sus estilos. -->
@@ -1968,6 +1969,7 @@
       desc.innerText = 'Dejanos tus datos y nuestro equipo te contactará en breve.';
     }
 
+    window.medirCapta?.('formulario', type === 'circuito' ? 'circuito' : 'demo');
     modal.classList.remove('hidden');
     document.body.style.overflowY = 'hidden';
     content.querySelector('button').focus();
@@ -2016,6 +2018,7 @@
     const form = e.target;
     try {
       await postForm('contact', form);
+      window.medirCapta?.('enviado', document.getElementById('interes').value ? 'circuito' : 'demo');
       document.getElementById('modalForm').classList.add('hidden');
       document.getElementById('modalSuccess').classList.remove('hidden');
       document.getElementById('modalSuccess').classList.add('flex');
