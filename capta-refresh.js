@@ -40,17 +40,8 @@
     if (event.key === 'Escape') resources.open = false;
   });
 
-  const vectorArt = document.querySelector('.vector-art');
-  let vectorVisible = false;
-  const syncVectorVisibility = () => vectorArt.classList.toggle('is-offscreen', !vectorVisible || document.hidden);
-  new IntersectionObserver(([entry]) => {
-    vectorVisible = entry.isIntersecting;
-    syncVectorVisibility();
-  }, { threshold: 0.1 }).observe(vectorArt);
-  document.addEventListener('visibilitychange', syncVectorVisibility);
-
   // Pause animated scenes when they are outside the viewport.
-  const scenes = document.querySelectorAll('main svg:not(.hero-orbit):not(.scene-connections):not(.capta-vector)');
+  const scenes = document.querySelectorAll('main svg:not(.hero-orbit):not(.scene-connections)');
   const sceneObserver = new IntersectionObserver((entries) => {
     entries.forEach(({ target, isIntersecting }) => {
       target.getAnimations({ subtree: true }).forEach((animation) => {
@@ -60,6 +51,6 @@
     });
   }, { rootMargin: '80px' });
   scenes.forEach((scene) => {
-    if (!scene.closest('.capta-vector')) sceneObserver.observe(scene);
+    sceneObserver.observe(scene);
   });
 })();

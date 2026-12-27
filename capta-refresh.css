@@ -267,62 +267,47 @@ svg rect[fill="#f5f5f7"] { fill:#f4f0e7; }
   .reference-hero-actions { gap:18px; }
 }
 
-/* One 16-second timeline connects the question, reply, order and kitchen. */
-.reference-art.vector-art { width:54%; top:105px; right:1%; pointer-events:auto; }
-.reference-hero:has(.vector-art) { min-height:max(clamp(740px,56.28vw,1020px),calc(49.68vw + 165px)); }
-.capta-vector { display:block; width:100%; height:auto; overflow:visible; }
-.capta-vector text { font-family:'DM Sans',sans-serif; fill:#131b29; }
-.capta-vector .v-message { font-size:19px; letter-spacing:-.4px; }
-.capta-vector .v-time { font-size:13px; fill:#a8a9af; }
-.capta-vector .v-card-title { font-size:21px; font-weight:700; letter-spacing:-.6px; }
-.capta-vector .v-item { font-size:19px; letter-spacing:-.35px; }
-.v-mascot { transform-origin:440px 650px; animation:v-float 8s ease-in-out infinite; }
-.v-thumb { transform-origin:626px 756px; animation:v-thumb 16s ease-in-out infinite; }
-.v-question { animation:v-question 16s ease-in-out infinite; }
-.v-reply { animation:v-reply 16s ease-in-out infinite; }
-.v-typing { fill:#d69c61; animation:v-typing 16s linear infinite; }
-.v-typing circle { animation:v-dot .8s ease-in-out infinite; }
-.v-typing circle:nth-child(2) { animation-delay:.14s; }
-.v-typing circle:nth-child(3) { animation-delay:.28s; }
-.v-confirm { animation:v-confirm 16s ease-in-out infinite; }
-.v-confirm-check { stroke-dasharray:1; animation:v-check 16s ease-in-out infinite; }
-.v-kitchen { animation:v-kitchen 16s ease-in-out infinite; }
-.v-print-paper { animation:v-paper 16s cubic-bezier(.2,.6,.3,1) infinite; }
-.v-arrow-one,.v-arrow-two { opacity:.25; }
-.v-arrow-one { animation:v-arrow-one 16s ease-in-out infinite; }
-.v-arrow-two { animation:v-arrow-two 16s ease-in-out infinite; }
-.v-arrow-draw { stroke-dasharray:1; stroke-dashoffset:0; }
-.v-arrow-one .v-arrow-draw { animation:v-path-one 16s ease-in-out infinite; }
-.v-arrow-two .v-arrow-draw { animation:v-path-two 16s ease-in-out infinite; }
-.vector-art.is-offscreen .capta-vector * { animation-play-state:paused!important; }
-@keyframes v-float { 0%,100% { transform:translateY(0) rotate(-.5deg); } 50% { transform:translateY(-9px) rotate(.5deg); } }
-@keyframes v-thumb { 0%,43%,75%,100% { transform:rotate(0); } 52%,63% { transform:rotate(-6deg); } }
-@keyframes v-question { 0% { opacity:0; transform:translateY(5px); } 5%,94% { opacity:1; transform:none; } 100% { opacity:0; } }
-@keyframes v-typing { 0%,7% { opacity:0; } 10%,20% { opacity:1; } 23%,100% { opacity:0; } }
-@keyframes v-dot { 50% { transform:translateY(-3px); opacity:.4; } }
-@keyframes v-reply { 0%,21% { opacity:0; transform:translateY(5px); } 26%,94% { opacity:1; transform:none; } 100% { opacity:0; } }
-@keyframes v-confirm { 0%,34% { opacity:.16; } 40%,94% { opacity:1; } 100% { opacity:.16; } }
-@keyframes v-check { 0%,36% { stroke-dashoffset:1; } 42%,100% { stroke-dashoffset:0; } }
-@keyframes v-kitchen { 0%,57% { opacity:.16; } 63%,94% { opacity:1; } 100% { opacity:.16; } }
-@keyframes v-paper { 0%,61% { transform:translateY(-8px); opacity:0; } 73%,94% { transform:none; opacity:1; } 100% { opacity:0; } }
-@keyframes v-arrow-one { 0%,25% { opacity:.15; } 30%,93% { opacity:1; } 100% { opacity:.15; } }
-@keyframes v-arrow-two { 0%,47% { opacity:.15; } 54%,93% { opacity:1; } 100% { opacity:.15; } }
-@keyframes v-path-one { 0%,25% { stroke-dashoffset:1; } 34%,94% { stroke-dashoffset:0; } 100% { stroke-dashoffset:1; } }
-@keyframes v-path-two { 0%,47% { stroke-dashoffset:1; } 57%,94% { stroke-dashoffset:0; } 100% { stroke-dashoffset:1; } }
-@media(min-width:1810px) { .reference-art.vector-art { width:970px; right:calc((100vw - 1810px)/2); } }
-@media(min-width:768px) and (max-width:1050px) { .reference-art.vector-art { width:53%; top:125px; } }
+/* Portada: el circuito de ventas y el marketing automatico. Las tarjetas son HTML (no un dibujo) para
+   que en el celular se lean; en computadora escalan con la escena (cqw). */
+.hero-ventas { min-height:max(clamp(740px,56.28vw,1020px),calc(49.68vw + 165px)); }
+.hv-arte { position:absolute; z-index:-1; top:105px; right:2.5%; width:53%; container-type:inline-size; }
+.hv-escena { position:relative; aspect-ratio:1000/900; font-size:clamp(12px,1.95cqw,19px); color:#131b29; }
+.hv-fondo { position:absolute; left:14%; top:16%; width:74%; height:80%; border-radius:58% 42% 47% 53% / 52% 46% 54% 48%; background:linear-gradient(140deg,#ffdca8b3,#fff1dd66); }
+.hv-mascota { position:absolute; left:21%; top:22%; width:62%; height:auto; animation:hv-flota 8s ease-in-out infinite; }
+.hv-carta { position:absolute; animation:hv-entra .7s cubic-bezier(.2,.8,.3,1) both; }
+.hv-carta > div { padding:1.15em 1.25em; border-radius:1.4em; background:#fff; box-shadow:0 14px 40px #b9783e26; }
+.hv-senal { left:0; top:3%; width:37%; rotate:-3deg; animation-delay:.35s; }
+.hv-oferta { right:0; top:0; width:45%; rotate:2.5deg; animation-delay:.9s; }
+.hv-pedido { right:-2%; top:71%; width:38%; rotate:3deg; animation-delay:1.45s; }
+.hv-vuelve { left:-1%; top:80%; width:42%; rotate:-2.5deg; animation-delay:2s; }
+.hv-titulo { margin-bottom:.55em; font-size:.88em; font-weight:700; color:#b8480a; }
+.hv-fila { display:flex; align-items:center; gap:.6em; padding:.32em 0; font-weight:600; letter-spacing:-.02em; line-height:1.25; }
+.hv-fila .material-symbols-outlined { flex:none; display:grid; place-items:center; width:1.75em; height:1.75em; border-radius:.55em; background:#fff0dc; color:#d95604; font-size:1.15em; }
+.hv-quien,.hv-ok { display:flex; align-items:center; gap:.75em; }
+.hv-quien > span,.hv-ok > span { flex:none; display:grid; place-items:center; width:2.5em; height:2.5em; border-radius:50%; background:linear-gradient(135deg,#ff990b,#ff5b05); color:#fff; font-weight:800; }
+.hv-ok > span.material-symbols-outlined { width:1.75em; height:1.75em; background:#16a34a; font-size:1.45em; }
+.hv-quien b,.hv-ok b { font-weight:700; letter-spacing:-.02em; line-height:1.25; }
+.hv-quien small,.hv-ok small { display:block; margin-top:.2em; font-size:.88em; font-weight:500; letter-spacing:0; line-height:1.35; color:#5f6673; }
+.hv-globo { margin-top:.85em; padding:.8em 1em; border-radius:.3em 1.1em 1.1em; background:#f5f3ef; line-height:1.45; }
+.hv-boton { margin-top:.6em; padding:.7em; border-radius:.9em; background:#ffe9d3; color:#a33d08; font-weight:700; text-align:center; }
+.reference-copy > .hv-ademas { margin-top:26px; font-size:15px; letter-spacing:0; color:#6a6f7a; }
+@keyframes hv-entra { from { opacity:0; transform:translateY(22px) scale(.96); } to { opacity:1; transform:none; } }
+@keyframes hv-flota { 0%,100% { transform:translateY(0) rotate(-.5deg); } 50% { transform:translateY(-9px) rotate(.5deg); } }
+@media(min-width:1810px) { .hv-arte { width:950px; right:calc((100vw - 1810px)/2 + 20px); } }
+@media(min-width:768px) and (max-width:1350px) { .hero-ventas .reference-copy h1 .hero-kicker { font-size:11px; letter-spacing:.05em; } }
+@media(min-width:768px) and (max-width:1050px) { .hv-arte { width:50%; top:130px; right:2%; } .hv-senal { width:43%; } .hv-oferta { width:52%; } .hv-pedido { width:47%; } .hv-vuelve { width:52%; } .hero-ventas .reference-copy h1 .hero-kicker { font-size:10.5px; letter-spacing:.05em; white-space:normal; max-width:30ch; } }
 @media(max-width:767px) {
-  .reference-hero:has(.vector-art) { min-height:0; }
-  .reference-art.vector-art { width:100%; margin:32px 0 0; top:auto; right:auto; padding:0 10px 15px; }
-  .capta-vector .v-message { font-size:21px; }
-  .capta-vector .v-item { font-size:20px; }
+  .hero-ventas { min-height:0; }
+  .hv-arte { position:relative; z-index:0; order:1; top:auto; right:auto; width:auto; margin:34px 18px 70px; }
+  .hv-escena { display:grid; grid-template-columns:1.25fr 1fr; gap:12px; aspect-ratio:auto; font-size:15px; }
+  .hv-fondo { left:-6%; top:-4%; width:112%; height:92%; }
+  .hv-carta { position:relative; left:auto; right:auto; top:auto; width:auto; rotate:none; }
+  .hv-carta > div { padding:15px 16px; border-radius:18px; }
+  .hv-senal { order:1; } .hv-oferta,.hv-pedido,.hv-vuelve { grid-column:1/-1; }
+  .hv-mascota { position:relative; order:2; left:auto; top:auto; width:118%; margin:0 -9%; align-self:end; }
+  .hv-oferta { order:3; } .hv-pedido { order:4; margin-left:9%; } .hv-vuelve { order:5; margin-right:9%; }
 }
-@media(prefers-reduced-motion:reduce) {
-  .capta-vector * { animation:none!important; }
-  .v-question,.v-reply,.v-confirm,.v-kitchen,.v-print-paper,.v-arrow-one,.v-arrow-two { opacity:1; }
-  .v-arrow-draw,.v-confirm-check { stroke-dashoffset:0; }
-  .capta-vector .v-typing { display:none; }
-}
+@media(prefers-reduced-motion:reduce) { .hv-carta,.hv-mascota { animation:none; } }
 
 /* Lo que es Capta, dentro del H1 y con el estilo de los eyebrow de la pagina:
    el titular comercial queda igual, pero el H1 dice que es un software de
